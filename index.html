@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя Визитка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- Аватар -->
+            <div class="avatar">
+                <img src="https://via.placeholder.com/150" alt="Ваше фото">
+            </div>
+
+            <!-- Основная информация -->
+            <h1 class="name">Ваше Имя</h1>
+            <p class="title">Профессия / Должность</p>
+            <p class="description">Краткое описание вашей деятельности и навыков</p>
+
+            <!-- Контакты -->
+            <div class="contacts">
+                <a href="mailto:your@email.com" class="contact-link">
+                    📧 Email
+                </a>
+                <a href="tel:+79999999999" class="contact-link">
+                    📱 Телефон
+                </a>
+                <a href="https://github.com" target="_blank" class="contact-link">
+                    💻 GitHub
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="contact-link">
+                    🔗 LinkedIn
+                </a>
+            </div>
+
+            <!-- Социальные сети -->
+            <div class="social">
+                <a href="https://twitter.com" target="_blank" class="social-link">Twitter</a>
+                <a href="https://instagram.com" target="_blank" class="social-link">Instagram</a>
+                <a href="https://facebook.com" target="_blank" class="social-link">Facebook</a>
+            </div>
+
+            <!-- Кнопка загрузки визитки -->
+            <button class="download-btn" onclick="downloadCard()">
+                ⬇️ Скачать визитку
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
